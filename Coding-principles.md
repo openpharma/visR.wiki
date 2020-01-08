@@ -1,0 +1,15 @@
+We wish the package to be easily used and integrated into then normal analysis and visualisation flow. This requires maximal compatibility with existing standard tools and packages. All new functions should thus preferably be built using the widely adapted **[tidyverse](https://www.tidyverse.org/)**.
+
+# Data Manipulation
+* Data is expected to be present in tidy form (one row per observation) unless otherwise noted. 
+* Ideally [tibbles](https://tibble.tidyverse.org/) are used rather than dataframes. 
+* The [magrittr pipe](https://magrittr.tidyverse.org/) (`%>%`) should be used for consecutive operations on the the data. 
+* For models the [broom package](https://github.com/tidyverse/broom) easily converts key information about the models into tidy data [tibbles](https://tibble.tidyverse.org/) for subsequent wrangling and visualisation.
+
+# Figures
+* Plotting should be implemented using **[ggplot2](https://ggplot2.tidyverse.org/)** unless this is not possible.
+* Interactivity may be provided using [ggplotly](https://plot.ly/ggplot2/getting-started/) or - if needed plotly or other packages 
+
+
+# Tables
+* Tables should always be also available as raw tibbles and output should not be only in formatted ways (e.g., only html, only markdown etc.)
