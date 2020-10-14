@@ -7,7 +7,9 @@ By using a common package for visualising data analysis results in the clinical 
 
 We are not judging on what visualisation you chose for your research question, but want facilitate to make you do your work as you need it!
 
-You can read more about the philosophy on page XYZ and page ABC for details on the architecture.
+You can read more about the philosophy of [Graphical Principles](https://github.com/openpharma/visR/wiki/Graphical-Principles) and [Package-Architecture](https://github.com/openpharma/visR/wiki/Package-Architecture) page for details on the architecture.
+
+Material of past presentations including that of R/Pharma 2020 can be found on the [Presentations](https://github.com/openpharma/visR/wiki/Presentations) page.
 
 ## Scope
 The main focus of the package is on visualisations (figures and tables) commonly needed in exploratory analyses encountered when working with Clinical Study as well as Real World data.
