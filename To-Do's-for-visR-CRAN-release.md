@@ -13,8 +13,29 @@ To Dos visR on CRAN
   - convert to S3
   - fix bug in DT table1 caption
 
-- **KM Plot**
---  <Steve to add>
+- **KM Model**
+--  Trend test + Equality across strata [Steven]
+ --- Finish function
+ --- Write unit testing
+
+--  Risktable: 
+ --- When min_at_risk = 0 show all information up untill last tick mark
+ --- How to write unit test?
+
+-- vr_KM_est
+ --- gather user requirements
+ --- write unit testing 
+
+-- vr_plot
+ --- Test transformations
+ --- Write unit tests
+
+-- get_quantiles
+ --- Verify
+ --- Write unit tests
+
+-- other functions
+ --- Write unit tests
 
 - **Cox PH model** integration
   - Summary table
