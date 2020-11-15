@@ -14,24 +14,20 @@ To Dos visR on CRAN
   - fix bug in DT table1 caption
 
 - **KM Model**
-  -  Trend test + Equality across strata [Steven]
-    - Finish function
-    - Write unit testing
-
-  -  Risktable: 
-    - When min_at_risk = 0 show all information up untill last tick mark
-    - How to write unit test?
-
- - vr_KM_est
-   - write unit testing 
-
+  - vr_KM_est
+    - write unit testing 
   - vr_plot
     - Test transformations
     - Write unit tests
-
- - get_quantiles
-   - Verify
-   - Write unit tests
+  - get_quantiles
+    - Verify
+    - Write unit tests
+  - Trend test + Equality across strata [Steven]
+    - Finish function
+    - Write unit testing
+  - Risktable
+    - When min_at_risk = 0 show all information up untill last tick mark
+    - How to write unit test?
 
 
 - **Cox PH model** integration
