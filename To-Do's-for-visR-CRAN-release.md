@@ -36,6 +36,8 @@ To Dos visR on CRAN
 
 - **Unit tests for all functions**
 
+- **Get CI/CD Workflow to successfully build package**
+
 - **Expand vignettes**
   - Provide example data set
   - One for each major feature
