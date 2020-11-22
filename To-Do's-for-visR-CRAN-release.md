@@ -24,6 +24,7 @@ To Dos visR on CRAN
     - Verify
     - Write unit tests
   - Trend test + Equality across strata [Steven]
+    - Verify
     - Finish function
     - Write unit testing
   - Risktable
