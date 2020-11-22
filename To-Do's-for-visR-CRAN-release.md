@@ -15,6 +15,7 @@ To Dos visR on CRAN
 
 - **KM Model**
   - vr_KM_est
+    - Add CNSR and AVAL to argument lists + adjust the code/documentation for this
     - write unit testing 
   - vr_plot
     - Test transformations
