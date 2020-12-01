@@ -1,6 +1,20 @@
 To Dos visR on CRAN
 
-- **Finalize API discussion**
+- **Finalize API discussion** [done]
+
+- **Tables** to new API: (`vr_create_tableone, vr_render_table, get_pvalue`)
+  - Generic table rendering (table 1 + other tables) [pull request]
+  - Split risktable to create table df for individual rendering + add_risktable fct for plotting)
+  - Table 1 (`vr_create_tableone.R`): 
+    - Implement as S3
+    - rename `group_cols` to `strata`
+    - implement `get_pvalue.tableone` to add column with p value to table 1 dataframe
+    - implement unit test (min 1)
+  - Table rendering
+    - simplify <title>/<caption> arguments to a single argument
+    - append N to column name in table1 function
+    - function to add footnotes on statistical tests performed (esp. for table1)
+  - fix bug in DT table captio
 
 - **Attrition code** to new API
   - table
@@ -8,10 +22,6 @@ To Dos visR on CRAN
   - flowchart
     - fix bug in how to integrate into report (vignette)
     - evaluate if there is a way to implement in ggplot)
-
-- **Table 1** to new API
-  - convert to S3
-  - fix bug in DT table1 caption
 
 - **KM Model**
   - vr_KM_est
