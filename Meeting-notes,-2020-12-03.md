@@ -19,5 +19,6 @@
         - No, remove such metadata from files and track in GitHub history
 6. timeline - target date for CRAN release?
     - We should go through the todos to decide what we **need** for the release and what are just nice-to-haves?
+        - documentation documentation documentation
     -  Charlotta and Rebecca will poach on Nathaniel :D
     
