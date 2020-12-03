@@ -14,4 +14,6 @@
     - Steven will share his knowledge about testthat with Rebecca
     - Marc will check in on people that might be able to give quality info on CI/CD
         - Do it on the 16.12?
-
+5. authoring notes on individual R files?
+    - Include refactoring as authorship?
+        - No, remove such metadata from files and track in GitHub history
