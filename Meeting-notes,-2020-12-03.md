@@ -13,4 +13,5 @@
 4. solution for unit testing in R?
     - Steven will share his knowledge about testthat with Rebecca
     - Marc will check in on people that might be able to give quality info on CI/CD
+        - Do it on the 16.12?
 
