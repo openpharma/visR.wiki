@@ -20,5 +20,6 @@
 6. timeline - target date for CRAN release?
     - We should go through the todos to decide what we **need** for the release and what are just nice-to-haves?
         - documentation documentation documentation
+        - more extensive testing -> Alex and Steven will work on some examples?
     -  Charlotta and Rebecca will poach on Nathaniel :D
     
