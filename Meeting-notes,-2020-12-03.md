@@ -5,4 +5,9 @@
 2. pval to compare strata is missing - implement a function for table_one objects?
     - call add_pvalue on the table object and then render table?
     - Inverse as implemented in plot
+3. function names are quite long?
+    - shorten terms like "table" to "tbl"?
+    - remove "vr_"?
+    - be less explicit in the names?
+    - Not yet a fixed solution, but we should try to do it early
 
