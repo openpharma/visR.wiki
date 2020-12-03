@@ -18,5 +18,5 @@
     - Include refactoring as authorship?
         - No, remove such metadata from files and track in GitHub history
 6. timeline - target date for CRAN release?
-    - what do we *need* for the release, what are just nice-to-haves?
+    - what do we **need** for the release, what are just nice-to-haves?
     
