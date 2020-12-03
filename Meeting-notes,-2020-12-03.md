@@ -10,4 +10,7 @@
     - remove "vr_"?
     - be less explicit in the names?
     - Not yet a fixed solution, but we should try to do it early
+4. solution for unit testing in R?
+    - Steven will share his knowledge about testthat with Rebecca
+    - 
 
