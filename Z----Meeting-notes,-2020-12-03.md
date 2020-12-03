@@ -26,11 +26,13 @@ Steven and Alexandra will add testing for get_pval to serve as example
 
 Steven will share his knowledge about testthat with Rebecca
 Marc will check in on people that might be able to give quality info on CI/CD
+
     - Do it on the 16.12? Mark will send a mail
 
 
 ## Timelines
 Target date for CRAN release?
+
     - We should go through the todos to decide what we **need** for the release and what are just nice-to-haves?
         - documentation documentation documentation
         - more extensive testing -> Alex and Steven will work on some examples?
