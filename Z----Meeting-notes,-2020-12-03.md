@@ -26,7 +26,7 @@ Steven and Alexandra will add testing for get_pval to serve as example
 
 Steven will share his knowledge about testthat with Rebecca
 Marc will check in on people that might be able to give quality info on CI/CD
-        - Do it on the 16.12? Mark will send a mail
+    - Do it on the 16.12? Mark will send a mail
 
 
 ## Timelines
