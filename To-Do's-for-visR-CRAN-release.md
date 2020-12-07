@@ -15,10 +15,10 @@ To Dos visR on CRAN
     - append N to column name in table1 function
     - function to add footnotes on statistical tests performed (esp. for table1)
   - fix bug in DT table caption
-- Postprocessing (after refactoring is approved)
-      - Check all descriptions
-      - Check all examples
-      - Check/Rewrite vignettes
+  - Postprocessing (after refactoring is approved)
+    - Check all descriptions
+    - Check all examples
+    - Check/Rewrite vignettes
 
 - **Attrition code** to new API
   - table
