@@ -8,7 +8,7 @@ To Dos visR on CRAN
   - Table 1 (`vr_create_tableone.R`): 
     - Implement as S3
     - rename `group_cols` to `strata` ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
-    - implement `get_pvalue.tableone` to add column with p value to table 1 dataframe
+    - implement `get_pvalue.tableone` to add column with p value to table 1 dataframe (wait for Steven and Alexandra)
     - implement unit test (min 1)
   - Table rendering (`vr_render_table`)
     - simplify <title>/<caption> arguments to a single argument
