@@ -13,7 +13,7 @@ To Dos visR on CRAN
   - Table rendering (`vr_render_table`)
     - simplify <title>/<caption> arguments to a single argument ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
     - append N to column name in table1 function ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]], but only added to the variable names now? Different styles?)
-    - function to add footnotes on statistical tests performed (esp. for table1)
+    - function to add footnotes on statistical tests performed (esp. for table1; give an additional argument? Wait for implementation of p-value function?)
   - fix bug in DT table caption
   - Postprocessing (after refactoring is approved)
     - Check all descriptions
