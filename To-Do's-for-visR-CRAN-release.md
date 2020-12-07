@@ -1,6 +1,6 @@
 To Dos visR on CRAN
 
-- ** \[ ] Finalize API discussion** [done]
+- **Finalize API discussion** [done]
 
 - **Tables** to new API: (`vr_create_tableone, vr_render_table, get_pvalue`)
   - Merge render_tableone and render_table code to single S3 table rendering function ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
