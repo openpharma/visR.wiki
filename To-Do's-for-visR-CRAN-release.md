@@ -6,10 +6,15 @@ To Dos visR on CRAN
   - Merge render_tableone and render_table code to single S3 table rendering function ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
   - Split risktable to create table df for individual rendering + add_risktable fct for plotting ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
   - Table 1 (`vr_create_tableone.R`): 
-    - Implement as S3
+    - Implement as S3 ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
     - rename `group_cols` to `strata` ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
-    - implement `get_pvalue.tableone` to add column with p value to table 1 dataframe (wait for Steven and Alexandra)
+    - implement `get_pvalue.tableone` to add column with p value to table 1 data frame (wait for Steven and Alexandra)
     - implement unit test (min 1)
+    - Postprocessing (after refactoring is approved)
+      - Check all descriptions
+      - Check all examples
+      - Check/Rewrite vignittes
+
   - Table rendering (`vr_render_table`)
     - simplify <title>/<caption> arguments to a single argument
     - append N to column name in table1 function
