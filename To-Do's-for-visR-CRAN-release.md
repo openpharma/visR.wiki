@@ -16,7 +16,7 @@ To Dos visR on CRAN
       - Check/Rewrite vignittes
 
   - Table rendering (`vr_render_table`)
-    - simplify <title>/<caption> arguments to a single argument
+    - simplify <title>/<caption> arguments to a single argument ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
     - append N to column name in table1 function
     - function to add footnotes on statistical tests performed (esp. for table1)
   - fix bug in DT table caption
