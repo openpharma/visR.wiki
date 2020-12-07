@@ -10,16 +10,15 @@ To Dos visR on CRAN
     - rename `group_cols` to `strata` ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
     - implement `get_pvalue.tableone` to add column with p value to table 1 data frame (wait for Steven and Alexandra)
     - implement unit test (min 1)
-    - Postprocessing (after refactoring is approved)
-      - Check all descriptions
-      - Check all examples
-      - Check/Rewrite vignittes
-
   - Table rendering (`vr_render_table`)
     - simplify <title>/<caption> arguments to a single argument ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
     - append N to column name in table1 function
     - function to add footnotes on statistical tests performed (esp. for table1)
   - fix bug in DT table caption
+- Postprocessing (after refactoring is approved)
+      - Check all descriptions
+      - Check all examples
+      - Check/Rewrite vignettes
 
 - **Attrition code** to new API
   - table
