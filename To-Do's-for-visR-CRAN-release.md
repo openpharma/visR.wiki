@@ -12,7 +12,7 @@ To Dos visR on CRAN
     - implement unit test (min 1)
   - Table rendering (`vr_render_table`)
     - simplify <title>/<caption> arguments to a single argument ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
-    - append N to column name in table1 function
+    - append N to column name in table1 function ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]], but only added to the variable names now? Different styles?)
     - function to add footnotes on statistical tests performed (esp. for table1)
   - fix bug in DT table caption
   - Postprocessing (after refactoring is approved)
