@@ -10,10 +10,11 @@ To Dos visR on CRAN
     - rename `group_cols` to `strata` ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
     - implement `get_pvalue.tableone` to add column with p value to table 1 data frame (wait for Steven and Alexandra)
     - implement unit test (min 1): Create simple data frame and test the basic treatment of factors/integers/characters
-    - repair summary function for integer
+    - repair summary function for integer ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
   - Table rendering (`vr_render_table`)
     - simplify <title>/<caption> arguments to a single argument ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
     - append N to column name in table1 function ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]], but only added to the variable names now? Different styles?)
+    - add footnote to tables ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
     - function to add footnotes on statistical tests performed (esp. for table1; give an additional argument? Wait for implementation of p-value function?)
   - fix bug in DT table caption
   - Postprocessing (after refactoring is approved)
