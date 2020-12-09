@@ -16,7 +16,7 @@ To Dos visR on CRAN
     - append N to column name in table1 function ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]], but only added to the variable names now? Different styles?)
     - add footnote to tables ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
     - function to add footnotes on statistical tests performed (esp. for table1; give an additional argument? Wait for implementation of p-value function?)
-  - fix bug in DT table caption
+  - fix bug in DT table caption (not sure how/if possible)
   - Postprocessing (after refactoring is approved)
     - Check all descriptions
     - Check all examples
