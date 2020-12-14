@@ -18,9 +18,9 @@ To Dos visR on CRAN
     - function to add footnotes on statistical tests performed (esp. for table1; give an additional argument? Wait for implementation of p-value function?)
   - fix bug in DT table caption (not sure how/if possible)
   - Postprocessing (after refactoring is approved)
-    - Check all descriptions
-    - Check all examples
-    - Check/Rewrite vignettes
+    - Check all descriptions ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
+    - Check all examples ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
+    - Check/Rewrite vignettes ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
 
 - **Attrition code** to new API
   - table
