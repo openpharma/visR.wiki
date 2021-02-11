@@ -2,7 +2,7 @@ To Dos visR on CRAN
 
 - **Finalize API discussion** [done]
 
-- **Tables** to new API: (`vr_create_tableone, vr_render_table, get_pvalue`)
+- **Tables** to new API: (`vr_create_tableone, vr_render_table, get_pvalue`) [done]
   - Merge render_tableone and render_table code to single S3 table rendering function ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
   - Split risktable to create table df for individual rendering + add_risktable fct for plotting ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
   - Table 1 (`vr_create_tableone.R`): 
@@ -30,10 +30,10 @@ To Dos visR on CRAN
     - evaluate if there is a way to implement in ggplot)
 
 - **KM Model**
-  - vr_KM_est
+  - vr_KM_est --> `visR::estimate_KM`
     - Add CNSR and AVAL to argument lists + adjust the code/documentation for this
     - write unit testing 
-  - vr_plot
+  - vr_plot --> `visR::plot`
     - Test transformations
     - Write unit tests
   - get_quantiles
@@ -44,7 +44,7 @@ To Dos visR on CRAN
     - Finish function
     - Write unit testing
   - Risktable
-    - When min_at_risk = 0 show all information up untill last tick mark
+    - When min_at_risk = 0 show all information up until last tick mark
     - How to write unit test?
 
 
