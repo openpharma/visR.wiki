@@ -21,36 +21,34 @@ To Dos visR on CRAN
     - Check all descriptions [done]
     - Check all examples [done]
     - Check/Rewrite vignettes
+- Port to new API:
+  - **Attrition code** to new API
+    - table
+    - barchart with labels
+    - flowchart
+      - fix bug in how to integrate into report (vignette)
+      - evaluate if there is a way to implement in ggplot)
 
-- **Attrition code** to new API
-  - table
-  - barchart with labels
-  - flowchart
-    - fix bug in how to integrate into report (vignette)
-    - evaluate if there is a way to implement in ggplot)
-
-- **KM Model**
-  - vr_KM_est --> `visR::estimate_KM`
-    - Add CNSR and AVAL to argument lists + adjust the code/documentation for this
-    - write unit testing 
-  - vr_plot --> `visR::plot`
-    - Test transformations
-    - Write unit tests
-  - get_quantiles
-    - Verify
-    - Write unit tests
-  - Trend test + Equality across strata [Steven]
-    - Verify
-    - Finish function
-    - Write unit testing
-  - Risktable
-    - When min_at_risk = 0 show all information up until last tick mark
-    - How to write unit test?
-
-
-- **Cox PH model** integration
-  - Summary table
-  - Add annotation to KM plot
+  - **KM Model**
+    - vr_KM_est --> `visR::estimate_KM`
+      - Add CNSR and AVAL to argument lists + adjust the code/documentation for this
+      - write unit testing 
+    - vr_plot --> `visR::plot`
+      - Test transformations
+      - Write unit tests
+    - get_quantiles
+      - Verify
+      - Write unit tests
+    - Trend test + Equality across strata [Steven]
+      - Verify
+      - Finish function
+      - Write unit testing
+    - Risktable
+      - When min_at_risk = 0 show all information up until last tick mark
+      - How to write unit test?
+  - **Cox PH model** integration
+    - Summary table
+    - Add annotation to KM plot
 
 - **Unit tests for all functions**
 
