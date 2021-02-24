@@ -3,24 +3,24 @@ To Dos visR on CRAN
 - **Finalize API discussion** [done]
 
 - **Tables** to new API: (`vr_create_tableone, vr_render_table, get_pvalue`) [done]
-  - <color green>Merge render_tableone and render_table code to single S3 table rendering function [done]</color>
-  - Split risktable to create table df for individual rendering + add_risktable fct for plotting ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
+  - Merge render_tableone and render_table code to single S3 table rendering function [done]
+  - Split risktable to create table df for individual rendering + add_risktable fct for plotting [done]
   - Table 1 (`vr_create_tableone.R`): 
-    - Implement as S3 ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
-    - rename `group_cols` to `strata` ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
+    - Implement as S3 [done]
+    - rename `group_cols` to `strata` [done]
     - implement `get_pvalue.tableone` to add column with p value to table 1 data frame (wait for Steven and Alexandra)
-    - implement unit test (min 1): Create simple data frame and test the basic treatment of factors/integers/characters
-    - repair summary function for integer ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
+    - implement unit test (min 1): Create simple data frame and test the basic treatment of factors/integers/characters [done - not commited]
+    - repair summary function for integer [done]
   - Table rendering (`vr_render_table`)
-    - simplify <title>/<caption> arguments to a single argument ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
-    - append N to column name in table1 function ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]], but only added to the variable names now? Different styles?)
-    - add footnote to tables ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
+    - simplify <title>/<caption> arguments to a single argument [done]
+    - append N to column name in table1 function ([done], but only added to the variable names now? Different styles?)
+    - add footnote to tables [done]
     - function to add footnotes on statistical tests performed (esp. for table1; give an additional argument? Wait for implementation of p-value function?)
   - fix bug in DT table caption (not sure how/if possible)
   - Postprocessing (after refactoring is approved)
-    - Check all descriptions ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
-    - Check all examples ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
-    - Check/Rewrite vignettes ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
+    - Check all descriptions [done]
+    - Check all examples [done]
+    - Check/Rewrite vignettes
 
 - **Attrition code** to new API
   - table
