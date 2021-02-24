@@ -22,14 +22,13 @@ To Dos visR on CRAN
     - Check all examples [done]
     - Check/Rewrite vignettes
 - Port to new API:
-  - **Attrition code** to new API
+  - Attrition code
     - table
     - barchart with labels
     - flowchart
       - fix bug in how to integrate into report (vignette)
       - evaluate if there is a way to implement in ggplot)
-
-  - **KM Model**
+  - KM Model
     - vr_KM_est --> `visR::estimate_KM`
       - Add CNSR and AVAL to argument lists + adjust the code/documentation for this
       - write unit testing 
@@ -46,15 +45,16 @@ To Dos visR on CRAN
     - Risktable
       - When min_at_risk = 0 show all information up until last tick mark
       - How to write unit test?
-  - **Cox PH model** integration
+  - Cox PH model integration
     - Summary table
     - Add annotation to KM plot
 
 - **Unit tests for all functions**
 
-- **Get CI/CD Workflow to successfully build package**
-
 - **Expand vignettes**
   - Provide example data set
   - One for each major feature
   - Update example TTE analysis
+
+- **Not for Release**
+  - Get CI/CD Workflow to successfully build package
