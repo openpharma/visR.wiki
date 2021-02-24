@@ -1,9 +1,11 @@
 To Dos visR on CRAN
 
+<hiddenSwitch Here comes my custom text>
+
 - **Finalize API discussion** [done]
-<hidden>My first hidden block</hidden>
+
 - **Tables** to new API: (`vr_create_tableone, vr_render_table, get_pvalue`) [done]
-  - Merge render_tableone and render_table code to single S3 table rendering function ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
+  - <hidden>Merge render_tableone and render_table code to single S3 table rendering function [done]</hidden>
   - Split risktable to create table df for individual rendering + add_risktable fct for plotting ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
   - Table 1 (`vr_create_tableone.R`): 
     - Implement as S3 ([[PR|https://github.com/openpharma/visR/tree/refactoring_tables]])
