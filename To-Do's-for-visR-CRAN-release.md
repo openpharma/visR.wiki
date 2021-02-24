@@ -21,7 +21,7 @@ To Dos visR on CRAN
     - Check all descriptions [done]
     - Check all examples [done]
     - Check/Rewrite vignettes
-- Port to new API:
+- **Port to new API:**
   - Attrition code
     - table
     - barchart with labels
