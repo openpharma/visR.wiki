@@ -58,3 +58,14 @@ To Dos visR on CRAN
 
 - **Not for Release**
   - Get CI/CD Workflow to successfully build package
+
+Link to function overview and sprint tasks:
+
+To Do List for final push to CRAN (from [Hadley's R Packages book](https://r-pkgs.org/release.html)):
+* Pick a version number.
+* Run and document R CMD check.
+* Check that you’re aligned with CRAN policies.
+* Update README.md and NEWS.md.
+* Submit the package to CRAN.
+* Prepare for the next version by updating version numbers.
+Publicise the new version.
