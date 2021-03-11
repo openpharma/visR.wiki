@@ -11,5 +11,5 @@
 - Suggest: thematic added
 - vdiffr is now being used for visual checks, is great
 - Probably not useful to have a wrapper using the corporate identity colours since they are not made for viz which would just lead to a million opiniopnated decisions
-  - Instead have a wrapper to create a 1:1 dict of "<strata name>" to "<hex colour>" that is consistent across all plots, no matter if the strata is actually present in this plot or not
+  - Instead have a wrapper to create a 1:1 dict of `strata name` to `hex colour` that is consistent across all plots, no matter if the strata is actually present in this plot or not
 - Some pull requests were closed
