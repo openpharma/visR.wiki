@@ -1,0 +1,3 @@
+Here we will curate a list of known things that break the code. This might or might not be addressed in the future.
+
+* [2021-03-18, @timtreis] visR::add_CNSR() evaluates to ggplot2::geom_point. We use `size` and `shape` in this function of which `size` accepts either any valid numeric value or a list that corresponds to the length of the input data. We are only testing single-length inputs and let ggplot throw its own warnings for non-matched lengths. Simultaneously, `shape` accepts either numbers corresponding to the [ggplot2::geom_point()](http://www.sthda.com/english/wiki/ggplot2-point-shapes) shapes or arbitrary strings. We also don't test for lists here.
