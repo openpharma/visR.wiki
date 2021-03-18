@@ -12,8 +12,8 @@ usethis::use_r()
 usethis::use_test()
 ```
 
-### After making changes and before committing, check the build using R CMD check:
-`devtools::check()`
+### Updating roxygen documentation (incl. namespace) and building
+`devtools::document()` followed by `devtools::build()`
 
 ### Install the package locally:
 
@@ -28,6 +28,9 @@ usethis::use_test()
 
 ### Build the page incl. documentation:
 `pkgdown::build_site()`
+
+### After making changes and before committing, check the build using R CMD check:
+`devtools::check()`
 
 
 ***
