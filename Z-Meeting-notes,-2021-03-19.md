@@ -10,10 +10,9 @@
   * User test and then maybe change
 * Plots in the vignette don't look nice. Why?
 * Document necessary version for important packages @everyone
-  * author
-  * base R
-  * dplyr
-  * survival 
-  * tidyr
-  * ggplot
-  * gt
+
+| Author    | R     | dplyr | survival | tidyr | ggplot2 | gt |
+| --------- | ----- | ----- |
+| @timtreis | 4.0.3 | 1.0.4 |
+| X | X |
+
