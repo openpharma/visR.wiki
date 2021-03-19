@@ -19,5 +19,4 @@ We wish the package to be easily used and integrated into then normal analysis a
 * Write tests as soon as the function is in a somewhat usable state. Improving is easier than starting.
 * Use vdiffr for comparison of anything plotted against a library of manually curated 
 * Educate over break: Rather than just stopping if parameters have been provided that don't make sense, like `shape = NULL`, just warn the user that this doesn't make sense and set it to a reasonable default, the function's default if applicable. 
-
-"But what if the user wanted to disable the `shape` that way?" -> Then just don't call the function to add it.
+  * "But what if the user wanted to disable the `shape` that way?" -> Then just don't call the function to add it.
