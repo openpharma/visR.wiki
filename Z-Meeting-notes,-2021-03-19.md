@@ -1,4 +1,4 @@
-# Agenda
+# Notes
 * Testing for ggplot warnings
 * default loading of library(survival) [Rebecca/Steven]
   * We will load survival and go for the easy route _for now_
