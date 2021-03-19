@@ -15,16 +15,15 @@
 | --------- | ----- | ----- | -------- | ----- | ------- | ----- |
 | @timtreis | 4.0.3 | 1.0.4 | 3.2.7    | 1.1.2 | 3.3.3   | 0.2.2 |
 
-`packages <- c("dplyr", "survival", "tidyr", "ggplot2", "gt")`
-`if (TRUE) {`
+`packages <- c("dplyr", "survival", "tidyr", "ggplot2", "gt")
+if (TRUE) {
   
-  `cat(paste0(R.Version()$version.string, "\n"))`
+  cat(paste0(R.Version()$version.string, "\n"))
   
-  `for (p in packages) {`
+  for (p in packages) {
   
-    `cat(paste(p, packageVersion(p), "\n"))`
+    cat(paste(p, packageVersion(p), "\n"))
   
-  `}`
+  }
 
-`}`
-
+}`
