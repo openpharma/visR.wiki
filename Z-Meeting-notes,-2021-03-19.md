@@ -1,9 +1,11 @@
 # Agenda
-- Testing for ggplot warnings
-- default loading of library(survival) [Rebecca/Steven]
-- Go through PR [All]
-- plot() overwriting base::plot
-  - We don't really use it outselves
-  - Other good verbs are already taken
-  - User test and then maybe change
-- Plots in the vignette don't look nice. Why?
+* Testing for ggplot warnings
+* default loading of library(survival) [Rebecca/Steven]
+  * We will load survival and go for the easy route _for now_
+  * @Steven -> Open issue to document us being inconsistent there. We will fix this in a later stage
+* Go through PR [All]
+* plot() overwriting base::plot
+  * We don't really use it outselves
+  * Other good verbs are already taken
+  * User test and then maybe change
+* Plots in the vignette don't look nice. Why?
