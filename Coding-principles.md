@@ -13,3 +13,8 @@ We wish the package to be easily used and integrated into then normal analysis a
 
 # Tables
 * Tables should always be also available as raw tibbles and output should not be only in formatted ways (e.g., only html, only markdown etc.)
+
+
+# Testing
+* Write tests as soon as the function is in a somewhat usable state. Improving is easier than starting.
+* Use vdiffr for comparison of anything plotted against a library of manually curated 
