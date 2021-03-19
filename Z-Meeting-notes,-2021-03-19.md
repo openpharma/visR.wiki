@@ -5,7 +5,8 @@
   * @Steven -> Open issue to document us being inconsistent there. We will fix this in a later stage
 * Go through PR [All]
 * plot() overwriting base::plot
-  * We don't really use it outselves
+  * We don't really use it ourselves
   * Other good verbs are already taken
   * User test and then maybe change
 * Plots in the vignette don't look nice. Why?
+* Document necessary version for important packages @everyone
