@@ -8,6 +8,7 @@ Notes
 * CRAN release scheduled for Q2.
   * We're already above documentation standards for CRAN, so everything on top is nice to have?
   * We should focus on essential parts and kick out the rest
+  * Why does our CI/CD fail?
 * Attrition
   * What coordinates do we use? Arbitrary coordinate axes are one option, maybe  
   * Charlotta has a prototype running, but it's not a "pure" solution
