@@ -8,7 +8,7 @@
   * plotly_A -> Conversion with ggplotly is almost ready, needs to be ported to new API -> Rebecca
     * Make sure it works, test on vignette
   * plotly_B -> Rebuild plot from survival object without ggplot
-    * apparently ggplot is slow with shiny plots? Could have value
+    * apparently ggplot is slow with shiny applications? Could add value
     * Marc is talking to someone that could be useful
     * not a priority for CRAN release
   * plotly_C -> plotly_A fails when risktable is present
