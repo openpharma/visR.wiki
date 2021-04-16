@@ -5,3 +5,5 @@ Notes
   - "we decided to allow functions to return tibble as well as dataframe (since tibble objects are also of class dataframe), but should make sure that all functions accept data.frames and tibbles"
 - Should be on CRAN by end of Mai?
   - additional sprint on the 07.05
+- Presentation that was scheduled for June got "reassigned", so we don't present there
+- There might be a separate event later that year
