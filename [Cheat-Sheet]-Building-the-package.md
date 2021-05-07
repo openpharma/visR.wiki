@@ -32,6 +32,8 @@ usethis::use_test()
 ### After making changes and before committing, check the build using R CMD check:
 `devtools::check()`
 
+### If you want to see how your brand new tests upped the code coverage
+`covr::report()`
 
 ***
 
