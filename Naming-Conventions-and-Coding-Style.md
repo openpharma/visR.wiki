@@ -10,10 +10,12 @@ There may be clashes in namespaces that can be omitted by explicitly prefixing t
 
 ### Granular functions
 * **`visR::estimate`**: estimator functions (e.g., `visR::estimate_KM`,  `visR::estimate_Cox`, `visR::estimate_MM`)
+* **`visR::apply`**:  functions to modify the input data and returned modified version of the input data (e.g., `visR::apply_attrition`,  `visR::apply_theme`, ...)
 * **`visR::get`**: getter functions to obtain specific statistics and derived data (e.g., `visR::get_p`,  `visR::get_CI`, `visR::get_risktable`, `visR::get_summarytable`)
-* **`visR::plot`**: modular plotting functions without specific styling. There is one base plotting function for defaults (`visR::plot`), plus explicit functions for specific  plot types (`visR::plot_barchart`, `visR::plot_sankey`, `visR::plot_attrition`, ...)
+* **`visR::visr`**: modular plotting functions without specific styling. There is one base plotting function for defaults (`visR::plot`), plus explicit functions for specific  plot types (`visR::plot_barchart`, `visR::plot_sankey`, `visR::plot_attrition`, ...)
 * **`visR::add`**:  functions to annotate additional data to plots (e.g., `visR::add_p`,  `visR::add_CI`, `visR::add_risktable`, ...)
 * **`visR::render`**: modular rendiering functions for tables? could also have explicit cases (not implemented as such yet: `visR::render_kable`, `visR::render_gt`, `visR::render_dt`, ..)
+
 
 ### Convenience functions
 Convenience functions should start with `vr_` and then a descriptive name for the type of analysis, e.g., `vr_time_to_event` for a function visualising time to event results or `vr_attrition` for visualising cohort attrition.
