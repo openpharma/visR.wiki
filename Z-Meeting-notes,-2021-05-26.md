@@ -1,7 +1,7 @@
 # Notes
 * We got three issues
-  * @timtreis will cover the two graphical ones
-  * XXX will do get_risktable related one
+  * Tim will cover the two graphical ones
+  * Steven/Rebecca will do get_risktable related one
 * We're passing the R-CMD checks now with develop
   * The official documentation gets rebuilt when our main passes?
   * Why is main not passing? 3 checks don't fail but also don't complete
