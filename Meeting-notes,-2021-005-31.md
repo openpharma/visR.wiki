@@ -8,3 +8,5 @@
 - Think about how we invite people to contribute -> Style/API/etc  
   - Have core meetings AND visR community meetings every X months
     - Discuss with users and potential collaborators
+- Doc gets automatically built once main fully runs through?
+  - Should all be finished for CRAN
