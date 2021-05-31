@@ -1,5 +1,6 @@
 # Notes release meeting
-- Many functions -> Internal meeting to that WE all know what's going on
+- Many functions gained a lot of functionality quickly
+  - Internal meeting to that WE all know what's going on
   - Write more vignettes that show all options
   - Write more extensive documentation
 - How will we all publicize the package?
