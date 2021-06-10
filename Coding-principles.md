@@ -10,6 +10,8 @@ We wish the package to be easily used and integrated into then normal analysis a
 * Plotting should be implemented using **[ggplot2](https://ggplot2.tidyverse.org/)** unless this is not possible.
 * Interactivity may be provided using [ggplotly](https://plot.ly/ggplot2/getting-started/) or - if needed plotly or other packages 
 
+# Style
+* CRAN requires us to use TRUE/FALSE, so don't use T/F.
 
 # Tables
 * Tables should always be also available as raw tibbles and output should not be only in formatted ways (e.g., only html, only markdown etc.)
