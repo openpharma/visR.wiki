@@ -1,4 +1,4 @@
-Since some of the test files are slowly becoming quite large and therefore hard to navigate, here is a script that scrapes the code and automatically outputs the order of specifications as found in the text.
+Since some of the test files are slowly becoming quite large and therefore hard to navigate, here is a script that scrapes the code and automatically outputs the order of specifications as found in the text. It does not have dependencies beyond base R.
 
 Script: https://gist.github.com/timtreis/06935400580779c5a2cc731c6db0aaae
 
