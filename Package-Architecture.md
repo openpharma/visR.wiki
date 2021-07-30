@@ -24,3 +24,6 @@ In detail, this is set up as
 * Abbreviations, variable definitions, hypothesis tests, could be shown as footnotes, or even shown in other ways.
 * Definitely include the table with number of events, at risk, censored observations as part of the plot, since it must be aligned with the rest of the plot (we can look at cowplot for aligning the plot and the table if needed).
 * We can add a set of input validation checks prior to execution for each function.
+
+## Complex function flows
+### render.R
