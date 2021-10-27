@@ -26,4 +26,4 @@ We wish the package to be easily used and integrated into then normal analysis a
 # Package maintenance 
 We have integrated several "watchdogs" into our testing routine to ensure adherence to certain standards that we've set. Those routines scan our codebase for possible style violations, similar to a linter, and update certain details. 
 ## 1) CRAN-watchdog
-For a successful submission to CRAN, certain rules have been set in place by the CRAN team, as for example the usage of `TRUE`/`FALSE` over `T`/`F`. 
+For a successful submission to CRAN, certain rules have been set in place by the CRAN team, as for example the usage of `TRUE`/`FALSE` over `T`/`F`. To ensure 
