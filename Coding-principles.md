@@ -22,3 +22,8 @@ We wish the package to be easily used and integrated into then normal analysis a
 * Use vdiffr for comparison of anything plotted against a library of manually curated plots.
 * Educate over break: Rather than just stopping if parameters have been provided that don't make sense, like `shape = NULL`, just warn the user that this doesn't make sense and set it to a reasonable default, the function's default if applicable. 
   * "But what if the user wanted to disable the `shape` that way?" -> Then just don't call the function to add it.
+
+# Package maintenance 
+We have integrated several "watchdogs" into our testing routine to ensure adherence to certain standards that we've set. Those routines scan our codebase for possible style violations, similar to a linter, and update certain details. 
+## 1) CRAN-watchdog
+For a successful submission to CRAN, certain rules have been set in place by the CRAN team, as for example the usage of `TRUE`/`FALSE` over `T`/`F`. 
