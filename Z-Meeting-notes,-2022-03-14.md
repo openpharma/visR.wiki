@@ -13,4 +13,6 @@
 
 ## 3. Clean up `visR` for 0.3 ([#334](https://github.com/openpharma/visR/issues/334), [#332](https://github.com/openpharma/visR/issues/332), [#329](https://github.com/openpharma/visR/issues/329), [#325](https://github.com/openpharma/visR/issues/325), [#323](https://github.com/openpharma/visR/issues/323), [#300](https://github.com/openpharma/visR/issues/300), [#299](https://github.com/openpharma/visR/issues/299))
 * @ddsjoberg did a thorough review of our package and identified quite a few aspects we've been neglecting until now. Many of those are organisational, we could tackle them for the next release as a general "modernisation/cleanup" effort.
+We should organize the issues inside milestones.
 
+## 4. Sprint planning
