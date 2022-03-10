@@ -2,7 +2,7 @@
 1. Riskmetric badge is not rendered correctly ([#337](https://github.com/openpharma/visR/issues/337))
 2. Use CRAN as `main` ([#331](https://github.com/openpharma/visR/issues/331), [#333](https://github.com/openpharma/visR/issues/333))
 3. Clean up `visR` for 0.3 ([#334](https://github.com/openpharma/visR/issues/334), [#332](https://github.com/openpharma/visR/issues/332), [#329](https://github.com/openpharma/visR/issues/329), [#325](https://github.com/openpharma/visR/issues/325), [#323](https://github.com/openpharma/visR/issues/323), [#324](https://github.com/openpharma/visR/pull/324), [#300](https://github.com/openpharma/visR/issues/300), [#299](https://github.com/openpharma/visR/issues/299))
-4. README GH Action now only runs on "important" branches ([#340](https://github.com/openpharma/visR/issues/340))
+4. README GH Action now only runs on "important" branches ([#340](https://github.com/openpharma/visR/issues/340), [#342](https://github.com/openpharma/visR/pull/342))
 5. Sprint planning
 
 # Notes
@@ -20,7 +20,7 @@
 We should organize the issues inside milestones.
 * [#324](https://github.com/openpharma/visR/pull/324) is merged -> We're now actually checking the versions we say we are compatible to (thanks @ddsjoberg!)
 
-## 4. README GH Action now only runs on "important" branches ([#340](https://github.com/openpharma/visR/issues/340))
+## 4. README GH Action now only runs on "important" branches ([#340](https://github.com/openpharma/visR/issues/340), [#342](https://github.com/openpharma/visR/pull/342))
 * Previously, the GH Action that generated our README was run on all PRs and then committed them to the PR. Now it is only done after merging into `main` and `develop`.
 
 ## 5. Sprint planning
