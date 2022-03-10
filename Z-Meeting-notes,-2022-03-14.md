@@ -2,6 +2,8 @@
 1. Riskmetric badge is not rendered correctly ([#337](https://github.com/openpharma/visR/issues/337))
 2. Use CRAN as `main` ([#331](https://github.com/openpharma/visR/issues/331), [#333](https://github.com/openpharma/visR/issues/333))
 3. Clean up `visR` for 0.3 ([#334](https://github.com/openpharma/visR/issues/334), [#332](https://github.com/openpharma/visR/issues/332), [#329](https://github.com/openpharma/visR/issues/329), [#325](https://github.com/openpharma/visR/issues/325), [#323](https://github.com/openpharma/visR/issues/323), [#324](https://github.com/openpharma/visR/pull/324), [#300](https://github.com/openpharma/visR/issues/300), [#299](https://github.com/openpharma/visR/issues/299))
+4. README GH Action runs on PRs, main branch would be enough ([#340](https://github.com/openpharma/visR/issues/340))
+5. Sprint planning
 
 # Notes
 
@@ -18,4 +20,7 @@
 We should organize the issues inside milestones.
 * [#324](https://github.com/openpharma/visR/pull/324) is merged -> We're now actually checking the versions we say we are compatible to (thanks @ddsjoberg!)
 
-## 4. Sprint planning
+## 4. README GH Action runs on PRs, main branch would be enough ([#340](https://github.com/openpharma/visR/issues/340))
+* Currently the GH Action that regenerates our README is run on all PRs and then commits them to the PR. Do we benefit from not just running it on our target branch (be it develop or main).
+
+## 5. Sprint planning
