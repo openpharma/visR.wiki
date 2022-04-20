@@ -33,3 +33,5 @@ The main focus of the package is on visualisations (figures and tables) commonly
 The visR project is a open source package jointly developed by volunteers in several pharma-/biotech companies.
 Everyone with an interest in adding to this package is very welcome to do so. Please visit the Contribution page for further Details.
 
+## Get Involved
+visR welcomes all kinds of contributions, be it bug reports, feature requests, and fully fledged pull requests for new features. Please visit the [Contribute page](https://github.com/openpharma/visR/wiki/Contribute) in the Wiki
