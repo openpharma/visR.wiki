@@ -20,7 +20,7 @@
 
 ## Milestone review
  - #299 Suggested packages are not checked on user end. Update version in description file + potentially add rlang::check installed package 
- - #304 Steven and Daniel to look at
+ - #304 Steven and Daniel to look at. Post-Meeting Note SH 02MAY2022. Agreed to skip for next CRAN release.
  - #331 should be reviewed by Mark and James
  - #334 lets do this at the end of the sprint.
  => action everyone review link of maintainer of styler to see preferred option
